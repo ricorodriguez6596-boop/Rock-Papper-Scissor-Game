@@ -40,7 +40,8 @@ header h1::after{
 /* Section */
 section{
     margin-inline: auto;
-    padding: 3rem;
+    padding-block: 3rem;
+    padding-inline: 1rem;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -50,6 +51,8 @@ section{
 .game-boxes{
     display: flex;
     gap: 3rem;
+    flex-wrap: wrap;
+    justify-content: center;
 }
 .game-items{
     width: 8rem; 
@@ -109,6 +112,7 @@ section{
 .game-mess:active{
     background-color: rgb(152, 14, 88);
     transition: none;
+    text-align: center;
 }
 
 
